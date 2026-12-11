@@ -40,4 +40,4 @@ Requires Python 3.10+ (Tkinter is included on Windows and macOS).
 ![Error](screenshots/error.png)
 
 ## Author
-Your Name, Roll No., University, Semester
+Eman Mazhar
