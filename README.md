@@ -35,9 +35,21 @@ Requires Python 3.10+ (Tkinter is included on Windows and macOS).
     py calc.py
 
 ## Screenshots
+
+### 1. Calculator and Result
 ![Result](screenshots/result.png)
+
+The main window. The left panel has the expression input, a live answer display, example buttons and a scientific keypad. The right panel shows the **phase tracker** at the top (Lexer, Parser, Semantic, Optimizer, CodeGen, VM). Each circle turns green with a tick when that compiler phase succeeds. The **Result** tab keeps a history of every calculation.
+
+### 2. Visual Abstract Syntax Tree
 ![AST](screenshots/ast.png)
+
+The **AST** tab draws the parse tree of the expression, shown both **before** and **after** optimization. Operators, numbers, variables and function calls each have their own colour. It shows how the parser applies operator precedence, and how the optimizer folds constant sub-expressions into single values.
+
+### 3. Error Detection
 ![Error](screenshots/error.png)
+
+When the input is invalid, the failing phase turns **red** with a cross, and the later phases stay inactive. The Result tab shows the error type, a clear message, and a `^` marker under the exact column where the problem is. The example shown is a **parser error** caused by a misplaced operator.
 
 ## Author
 Eman Mazhar
