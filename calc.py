@@ -5,7 +5,7 @@ from tkinter import ttk, filedialog, messagebox
 #  SMART CALCULATOR COMPILER  -  Compiler Construction Project
 #  Lexer > Parser > Semantic > Intermediate Code > Optimizer
 #  > Code Generator > Virtual Machine
-#  Needs only Python 3.   Run:  python smart_compiler_final.py
+#  Needs only Python 3.   Run:  py calc.py in terminal
 # =====================================================================
 
 class Err(Exception):
