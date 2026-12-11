@@ -32,7 +32,7 @@ A compiler for arithmetic expressions with a modern dark GUI, built in Python (T
 ## How to Run
 Requires Python 3.10+ (Tkinter is included on Windows and macOS).
 
-    python calc.py
+    py calc.py
 
 ## Screenshots
 ![Result](screenshots/result.png)
