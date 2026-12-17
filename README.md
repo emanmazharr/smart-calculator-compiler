@@ -51,5 +51,4 @@ The **AST** tab draws the parse tree of the expression, shown both **before** an
 
 When the input is invalid, the failing phase turns **red** with a cross, and the later phases stay inactive. The Result tab shows the error type, a clear message, and a `^` marker under the exact column where the problem is. The example shown is a **parser error** caused by a misplaced operator.
 
-## Author
-Eman Mazhar
+
